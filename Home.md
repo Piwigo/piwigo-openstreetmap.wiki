@@ -7,9 +7,10 @@ Feel free to edit it and contribute.
 This plugin display location information on your web gallery [Piwigo](http://piwigo.org) with the only open source worldwide map [OpenStreetMap](http://www.openstreetmap.org), created by people like you.
 
 ## Information
-Make sure that the position you choose for the map is set in Display options to be visible and does exist.
+Make sure that the position you choose for the map is set in 'Display' options to be visible and does exist.
+Configuration -> Options -> Display
 
-For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
+For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but Admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
