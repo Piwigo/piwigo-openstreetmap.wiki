@@ -10,3 +10,8 @@ This plugin display location information on your web gallery [Piwigo](http://piw
 Make sure that the position you choose for the map is set in Display options to be visible and does exist.
 
 For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
+
+## Support
+To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
+
+Help me improve the plugin, rate my [plugin](http://piwigo.org/ext/extension_view.php?eid=701), and if possible please send a greeting message to me ;)
