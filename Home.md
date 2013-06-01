@@ -1,0 +1,1 @@
+Welcome to the piwigo-openstreetmap wiki!
