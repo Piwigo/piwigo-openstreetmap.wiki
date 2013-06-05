@@ -18,7 +18,8 @@ For example the 'Who can see this photo' option is only available to Admin, so c
 
 ### Select the popup description
 You can select what you wish to display in the Popup.
-It should also work with representative file.
+
+It also works with representative file like for video.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
