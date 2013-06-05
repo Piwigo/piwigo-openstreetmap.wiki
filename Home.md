@@ -14,12 +14,16 @@ Configuration -> Options -> Display
 
 For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but Admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
 
+![Sample Location](location.png)
+
 ## Left menu configuration
 
 ### Select the popup description
 You can select what you wish to display in the Popup.
 
 It also works with representative file like for video.
+
+![Sample world map](worlmap.png)
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
