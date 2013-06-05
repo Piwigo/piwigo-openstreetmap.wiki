@@ -1,4 +1,4 @@
-# piwigo-videojs
+# piwigo-openstreetmap
 
 This place is mean to store the documentation of the plugin [piwigo-openstreetmap](http://piwigo.org/ext/extension_view.php?eid=701).
 
@@ -14,7 +14,9 @@ Configuration -> Options -> Display
 
 For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but Admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
 
-![Sample Location](location.png)
+Then you adapt to you need to layout of the map.
+
+![Sample Location](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/location.png)
 
 ## Left menu configuration
 
@@ -23,7 +25,7 @@ You can select what you wish to display in the Popup.
 
 It also works with representative file like for video.
 
-![Sample world map](worlmap.png)
+![Sample world map](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap.png)
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
