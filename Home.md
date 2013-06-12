@@ -41,12 +41,12 @@ However I offer you the choice to show other the attribution if you want.
 ## Plugin options
 
 ### Auto Sync EXIF
-If you don't have 'RV Maps & Earth' installed, you want to be able to sync the EXIF GPS information from the picture. This options allow you to do so.
+If you don't have 'RV Maps & Earth' installed, you might want to be able to sync the EXIF GPS information from the picture. This options allow you to do so.
 
 The code is mostly from the 'RV Maps & Earth' plugin.
 
 ### Batch Manager integration
-If you don't have 'RV Maps & Earth' installed, you want to be able to manage the GPS infomration from a single o multiple picture. This options allow you to do so.
+If you don't have 'RV Maps & Earth' installed, you might want to be able to manage the GPS information from a single or multiple pictures. This options allow you to do so.
 
 The code is mostly from the 'RV Maps & Earth' plugin.
 
