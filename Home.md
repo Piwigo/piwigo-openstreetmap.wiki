@@ -28,10 +28,10 @@ It also works with representative file like for video.
 ![Sample world map](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap.png)
 
 ## Map configuration
-Because OpenStreetMap is only about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
+OpenStreetMap is all about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
 
 This explain why there is multiple Map style available, not all of them are free and OpenSource, they are call [OpenStreetMap tiles](http://wiki.openstreetmap.org/wiki/Tiles).
-You can also use your own server to do so and use the 'Custom map style' parameter.
+You can also use your own server or private title plan, to do so use the 'Custom map style' parameter.
 
 ### Attribution
 [OpenStreetMap copyright](http://www.openstreetmap.org/copyright) is mandatory.
