@@ -40,7 +40,7 @@ However I offer you the choice to show other the attribution if you want.
 
 ## Plugin options
 
-### Sync EXIF
+### Auto Sync EXIF
 If you don't have 'RV Maps & Earth' installed, you want to be able to sync the EXIF GPS information from the picture. This options allow you to do so.
 
 The code is mostly from the 'RV Maps & Earth' plugin.
