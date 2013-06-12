@@ -27,6 +27,29 @@ It also works with representative file like for video.
 
 ![Sample world map](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap.png)
 
+## Map configuration
+Because OpenStreetMap is only about data and not render, everybody can use those data and render them how they want it.
+
+This explain why there is multiple Map style available, not all of them are free and OpenSource.
+You can also use your own server to do so and use the 'Custom map style' parameter.
+
+### Attribution
+[OpenStreetMap copyright](http://www.openstreetmap.org/copyright) is mandatory.
+
+However I offer you the choice to show other the attribution if you want.
+
+## Plugin options
+
+### Sync EXIF
+If you don't have 'RV Maps & Earth' installed, you want to be able to sync the EXIF GPS information from the picture. This options allow you to do so.
+
+The code is mostly from the 'RV Maps & Earth' plugin.
+
+### Batch Manager integration
+If you don't have 'RV Maps & Earth' installed, you want to be able to manage the GPS infomration from a single o multiple picture. This options allow you to do so.
+
+The code is mostly from the 'RV Maps & Earth' plugin.
+
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
 
