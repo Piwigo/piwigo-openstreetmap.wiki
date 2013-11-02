@@ -57,8 +57,8 @@ You can 'Point and click' a new location for a photo in the photo properties men
 
 ## Translation
 You help by translating the plugin in your language.
-It is available via the translate tool from piwigo.
-[translate](http://piwigo.org/translate/project.php?project=piwigo_openstreetmap)
+It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_openstreetmap)
+ from piwigo.
 
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
