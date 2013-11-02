@@ -50,6 +50,16 @@ If you don't have 'RV Maps & Earth' installed, you might want to be able to mana
 
 The code is mostly from the 'RV Maps & Earth' plugin.
 
+## Photo Edit
+You can 'Point and click' a new location for a photo in the photo properties menu by selecting the OpenStreetMap.
+
+![Sample Point and click](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/point_and_click.png)
+
+## Translation
+You help by translating the plugin in your language.
+It is available via the translate tool from piwigo.
+[translate](http://piwigo.org/translate/project.php?project=piwigo_openstreetmap)
+
 ## Support
 To get support, please create new [issue](https://github.com/xbgmsharp/piwigo-openstreetmap/issues)
 
