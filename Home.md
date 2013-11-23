@@ -14,7 +14,7 @@ Configuration -> Options -> Display
 
 For example the 'Who can see this photo' option is only available to Admin, so choosing this will make the map invisible to everyone but Admin, and choosing something like 'Date Taken' will hide the map for any photos where there is no 'Date taken' in the Metadata (eg photos stripped of Metadata by software) and one is not set in Batch Manager.
 
-Then you adapt to you need to layout of the map.
+Then adapt to your need the layout of the map.
 
 ![Sample Location](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/location.png)
 
@@ -36,7 +36,7 @@ You can also use your own server or private title plan, to do so use the 'Custom
 ### Attribution
 [OpenStreetMap copyright](http://www.openstreetmap.org/copyright) is mandatory.
 
-However I offer you the choice to show other the attribution if you want.
+However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
 
 ## Plugin options
 
