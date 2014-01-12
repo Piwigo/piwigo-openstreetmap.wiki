@@ -20,6 +20,7 @@ Then adapt to your need the layout of the map.
 
 ## Left menu configuration
 This allow to show a WorldMap link for your gallery and/or by album and/or by category.
+
 The latest WorldMap (version2) require a modern browser to display correctly.
 
 The old version is still available, to change it, make the link point the desired version.
@@ -46,10 +47,10 @@ You can select what you wish to display in the Popup or change the map tiles, et
 It also works with representative file like for video.
 
 Version1
-![Sample world map v1](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap1.png)
+![Sample world map v1](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worldmap1.png)
 
 Version2
-![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap2.png)
+![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worldmap2.png)
 
 ## Map configuration
 OpenStreetMap is all about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
