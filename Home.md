@@ -19,13 +19,37 @@ Then adapt to your need the layout of the map.
 ![Sample Location](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/location.png)
 
 ## Left menu configuration
+This allow to show a WorldMap link for your gallery and/or by album and/or by category.
+The latest WorldMap (version2) require a modern browser to display correctly.
 
-### Select the popup description
-You can select what you wish to display in the Popup.
+The old version is still available, to change it, make the link point the desired version.
+from :
+```
+# cat  /var/www/piwigo/osmmap.php
+<?php
+define('PHPWG_ROOT_PATH','./');
+include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap2.php');
+?>
+```
+to:
+```
+# cat  /var/www/piwigo/osmmap.php
+<?php
+define('PHPWG_ROOT_PATH','./');
+include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap.php');
+?>
+```
+
+Multiple options are available.
+You can select what you wish to display in the Popup or change the map tiles, etc...
 
 It also works with representative file like for video.
 
-![Sample world map](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap.png)
+Version1
+![Sample world map v1](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap1.png)
+
+Version2
+![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap2.png)
 
 ## Map configuration
 OpenStreetMap is all about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
@@ -37,18 +61,6 @@ You can also use your own server or private title plan, to do so use the 'Custom
 [OpenStreetMap copyright](http://www.openstreetmap.org/copyright) is mandatory.
 
 However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
-
-## Plugin options
-
-### Auto Sync EXIF
-If you don't have 'RV Maps & Earth' installed, you might want to be able to sync the EXIF GPS information from the picture. This options allow you to do so.
-
-The code is mostly from the 'RV Maps & Earth' plugin.
-
-### Batch Manager integration
-If you don't have 'RV Maps & Earth' installed, you might want to be able to manage the GPS information from a single or multiple pictures. This options allow you to do so.
-
-The code is mostly from the 'RV Maps & Earth' plugin.
 
 ## Photo Edit
 You can 'Point and click' a new location for a photo in the photo properties menu by selecting the OpenStreetMap.
