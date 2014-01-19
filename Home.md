@@ -26,7 +26,7 @@ The latest WorldMap (version2) require a modern browser to display correctly.
 The old version is still available, to change it, make the link point the desired version.
 from :
 ```
-# cat  /var/www/piwigo/osmmap.php
+$ cat  /var/www/piwigo/osmmap.php
 <?php
 define('PHPWG_ROOT_PATH','./');
 include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap2.php');
@@ -34,7 +34,7 @@ include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap2.php');
 ```
 to:
 ```
-# cat  /var/www/piwigo/osmmap.php
+$ cat  /var/www/piwigo/osmmap.php
 <?php
 define('PHPWG_ROOT_PATH','./');
 include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap.php');
@@ -46,10 +46,10 @@ You can select what you wish to display in the Popup or change the map tiles, et
 
 It also works with representative file like for video.
 
-Version1
+### Version1
 ![Sample world map v1](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap1.png)
 
-Version2
+### Version2
 ![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap2.png)
 
 ## Map configuration
