@@ -23,6 +23,8 @@ This allow to show a WorldMap link for your gallery and/or by album and/or by ca
 
 The latest WorldMap (version2) require a modern browser to display correctly.
 
+The beta WorldMap (version3) is leaflet plugin to fully responsive.
+
 The old version is still available, to change it, make the link point the desired version.
 from :
 ```
@@ -32,7 +34,7 @@ define('PHPWG_ROOT_PATH','./');
 include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap2.php');
 ?>
 ```
-to:
+to (version 1):
 ```
 $ cat  /var/www/piwigo/osmmap.php
 <?php
@@ -40,6 +42,13 @@ define('PHPWG_ROOT_PATH','./');
 include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap.php');
 ?>
 ```
+to (version 3):
+```
+$ cat  /var/www/piwigo/osmmap.php
+<?php
+define('PHPWG_ROOT_PATH','./');
+include_once( PHPWG_ROOT_PATH. 'plugins/piwigo-openstreetmap/osmmap3.php');
+?>
 
 Multiple options are available.
 You can select what you wish to display in the Popup or change the map tiles, etc...
