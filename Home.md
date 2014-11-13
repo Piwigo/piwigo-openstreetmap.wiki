@@ -4,7 +4,7 @@ This place is mean to store the documentation of the plugin [piwigo-openstreetma
 
 Feel free to edit it and contribute.
 
-This [plugin](http://piwigo.org/ext/extension_view.php?eid=701) display location information on your web gallery [Piwigo](http://piwigo.org) with the only open source worldwide map [OpenStreetMap](http://www.openstreetmap.org), created by people like you.
+This [plugin](http://piwigo.org/ext/extension_view.php?eid=701) displays location information on your web gallery [Piwigo](http://piwigo.org) with the only open source worldwide map [OpenStreetMap](http://www.openstreetmap.org), created by people like you.
 
 ## Right panel configuration
 
