@@ -85,7 +85,7 @@ You can 'Point and click' a new location for multiple photo using the batch mana
 
 ![Sample OpenStreetMap batch manager](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
 
-# GPX
+## GPX
 The plugin now support GPX tracks. Each tracks is display as an image item, this mean all GPX tracks file have all PWG features like permission, album, etc...
 
 ## Translation
