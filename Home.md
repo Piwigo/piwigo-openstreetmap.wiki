@@ -25,6 +25,7 @@ The latest WorldMap (version2) require a modern browser to display correctly.
 
 The beta WorldMap (version3) is leaflet plugin to fully responsive.
 
+You can select the default WorldMap layout from the configuration menu
 The old version is still available, to change it, make the link point the desired version.
 
 from :
@@ -78,6 +79,14 @@ However I offer you the choice to show other attribution (eg: Library note, Tile
 You can 'Point and click' a new location for a photo in the photo properties menu by selecting the OpenStreetMap.
 
 ![Sample OpenStreetMap photo edit](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
+
+## Batch Manager
+You can 'Point and click' a new location for multiple photo using the batch manager.
+
+![Sample OpenStreetMap batch manager](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
+
+# GPX
+The plugin now support GPX tracks. Each tracks is display as an image item, this mean all GPX tracks file have all PWG features like permission, album, etc...
 
 ## Translation
 You help by translating the plugin in your language.
