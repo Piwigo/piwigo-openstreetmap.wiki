@@ -23,7 +23,7 @@ This allow to show a WorldMap link for your gallery and/or by album and/or by ca
 
 The latest WorldMap (version2) require a modern browser to display correctly.
 
-The beta WorldMap (version3) is leaflet plugin to fully responsive.
+The beta WorldMap (version3) is leaflet plugin to be fully responsive.
 
 You can select the default WorldMap layout from the configuration menu
 The old version is still available, to change it, make the link point the desired version.
@@ -64,6 +64,12 @@ It also works with representative file like for video.
 ### Version2
 ![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap2.png)
 
+## Category's description
+You can display a world map on category's description, will display all the images in the gallery.
+
+## Main menu
+You can display a world map on main menu, will display all the images in the gallery.
+
 ## Map configuration
 OpenStreetMap is all about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
 
@@ -82,11 +88,16 @@ You can 'Point and click' a new location for a photo in the photo properties men
 
 ## Batch Manager
 You can 'Point and click' a new location for multiple photo using the batch manager.
+it does support batch manager in global and single mode.
 
-![Sample OpenStreetMap batch manager](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
+![Sample OpenStreetMap batch manager global](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_batch_manager_global.png)
+
+![Sample OpenStreetMap batch manager single](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_batch_manager_single.png)
 
 ## GPX
 The plugin now support GPX tracks. Each tracks is display as an image item, this mean all GPX tracks file have all PWG features like permission, album, etc...
+
+GPX track file display a map with an elevation panel.
 
 ## Translation
 You help by translating the plugin in your language.
