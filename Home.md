@@ -6,6 +6,10 @@ Feel free to edit it and contribute.
 
 This [plugin](http://piwigo.org/ext/extension_view.php?eid=701) displays location information on your web gallery [Piwigo](http://piwigo.org) with the only open source worldwide map [OpenStreetMap](http://www.openstreetmap.org), created by people like you.
 
+Piwigo plugins directory need to be writable to install the plugin.
+
+Piwigo root directory need to writable to create 'osmmap.php' file.
+
 ## Right panel configuration
 
 ### Add location before
@@ -95,7 +99,10 @@ it does support batch manager in global and single mode.
 ![Sample OpenStreetMap batch manager single](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_batch_manager_single.png)
 
 ## GPX
+This plugin extend PWG support for GPX tracks file.
 The plugin now support GPX tracks. Each tracks is display as an image item, this mean all GPX tracks file have all PWG features like permission, album, etc...
+You should upload GPX tracks are per normal photos to PWG. 
+All need is to upload your GPX tracks file the PWG way.
 
 GPX track file display a map with an elevation panel.
 
