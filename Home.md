@@ -109,7 +109,7 @@ GPX track file display a map with an elevation panel.
 ![Sample OpenStreetMap GPX](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_gpx.png)
 
 ## Translation
-You help by translating the plugin in your language.
+You can help by translating the plugin in your language.
 It is available via the [translate tool](http://piwigo.org/translate/project.php?project=piwigo_openstreetmap)
  from piwigo.
 
