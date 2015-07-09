@@ -86,13 +86,22 @@ You can also use your own server or private title plan, to do so use the 'Custom
 
 However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
 
+## Keywords panel
+
+**Tag name group**
+
+By default, it is "location". It will create tags like: "location:Germany" or "location:Paris".
+
+Tag are create from the address part like city, country, postcode, etc...
+
+It is base on the icon return by the reverse geo code from MapQuest.
+
 ## Features
 
 ### Photo Edit
 You can 'Point and click' a new location for a photo in the photo properties menu by selecting the OpenStreetMap.
 
 ![Sample OpenStreetMap photo edit](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
-
 
 ### Batch Manager
 You can 'Point and click' a new location for multiple photo using the batch manager.
@@ -111,16 +120,6 @@ All need is to upload your GPX tracks file the PWG way.
 GPX track file display a map with an elevation panel.
 
 ![Sample OpenStreetMap GPX](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_gpx.png)
-
-## Keywords panel
-
-**Tag name group**
-
-By default, it is "location". It will create tags like: "location:Germany" or "location:Paris".
-
-Tag are create from the address part like city, country, postcode, etc...
-
-It is base on the icon return by the reverse geo code from MapQuest.
 
 ## Translation
 You can help by translating the plugin in your language. Thanks to the contributors.
