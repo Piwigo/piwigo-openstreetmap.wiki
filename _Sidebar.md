@@ -6,6 +6,8 @@
   * Main menu
   * Map configuration
 
+* Keywords panel
+
 * Features
   * Photo Edit
   * Batch Manager
