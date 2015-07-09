@@ -10,9 +10,10 @@ Piwigo plugins directory need to be writable to install the plugin.
 
 Piwigo root directory need to writable to create 'osmmap.php' file.
 
-## Right panel configuration
+## Configuration panel
+### Right panel configuration
 
-### Add location before
+#### Add location before
 Make sure that the position you choose for the map is set in 'Display' options to be visible and does exist.
 Configuration -> Options -> Display
 
@@ -22,7 +23,7 @@ Then adapt to your need the layout of the map.
 
 ![Sample Location](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/location.png)
 
-## Left menu configuration
+### Left menu configuration
 This allow to show a WorldMap link for your gallery and/or by album and/or by category.
 
 The latest WorldMap (version2) require a modern browser to display correctly.
@@ -62,25 +63,25 @@ You can select what you wish to display in the Popup or change the map tiles, et
 
 It also works with representative file like for video.
 
-### Version1
+#### Version1
 ![Sample world map v1](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap1.png)
 
-### Version2
+#### Version2
 ![Sample world map v2](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/worlmap2.png)
 
-## Category's description
+### Category's description
 You can display a world map on category's description, will display all the images in the gallery.
 
-## Main menu
+### Main menu
 You can display a world map on main menu, will display all the images in the gallery.
 
-## Map configuration
+### Map configuration
 OpenStreetMap is all about data and not render, everybody can use those data and render them how they want it, [Planet OSM](http://planet.openstreetmap.org/) is a good starting point.
 
 This explain why there is multiple Map style available, not all of them are free and OpenSource, they are call [OpenStreetMap tiles](http://wiki.openstreetmap.org/wiki/Tiles).
 You can also use your own server or private title plan, to do so use the 'Custom map style' parameter.
 
-### Attribution
+#### Attribution
 [OpenStreetMap copyright](http://www.openstreetmap.org/copyright) is mandatory.
 
 However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
@@ -107,6 +108,16 @@ All need is to upload your GPX tracks file the PWG way.
 GPX track file display a map with an elevation panel.
 
 ![Sample OpenStreetMap GPX](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_gpx.png)
+
+## Keywords panel
+
+**Tag name group**
+
+By default, it is "location". It will create tags like: "location:Germany" or "location:Paris".
+
+Tag are create from the address part like city, country, postcode, etc...
+
+It is base on the icon return by the reverse geo code from MapQuest.
 
 ## Translation
 You can help by translating the plugin in your language. Thanks to the contributors.
