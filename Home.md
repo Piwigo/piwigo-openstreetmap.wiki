@@ -86,12 +86,15 @@ You can also use your own server or private title plan, to do so use the 'Custom
 
 However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
 
-## Photo Edit
+## Features
+
+### Photo Edit
 You can 'Point and click' a new location for a photo in the photo properties menu by selecting the OpenStreetMap.
 
 ![Sample OpenStreetMap photo edit](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_photo_edit.png)
 
-## Batch Manager
+
+### Batch Manager
 You can 'Point and click' a new location for multiple photo using the batch manager.
 it does support batch manager in global and single mode.
 
@@ -99,7 +102,7 @@ it does support batch manager in global and single mode.
 
 ![Sample OpenStreetMap batch manager single](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_batch_manager_single.png)
 
-## GPX
+### GPX
 This plugin extend PWG support for GPX tracks file.
 The plugin now support GPX tracks. Each tracks is display as an image item, this mean all GPX tracks file have all PWG features like permission, album, etc...
 You should upload GPX tracks are per normal photos to PWG. 
