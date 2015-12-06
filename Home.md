@@ -117,7 +117,8 @@ The plugin now support GPX tracks. Each tracks is display as an image item, this
 You should upload GPX tracks are per normal photos to PWG. 
 All need is to upload your GPX tracks file the PWG way.
 
-By default PWG only lets you upload photo-types, so you need to go to Local Files Editor and cut and paste in this line:
+By default PWG only lets you upload photo-types, so you need to go to Local Files Editor plugin and cut and paste in this line:
+Plugins -> LocalFiles Editor:
 ```
           $conf['upload_form_all_types'] = true;
 ```
