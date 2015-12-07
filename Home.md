@@ -87,14 +87,15 @@ You can also use your own server or private title plan, to do so use the 'Custom
 However I offer you the choice to show other attribution (eg: Library note, Tile note, Author note) if you want to.
 
 ## Keywords panel
+You can create tags from the address base on the GPS (latitude, longitude) metadata information.
+This feature require [Tag Groups plugin](http://piwigo.org/ext/extension_view.php?eid=781).
+OSM only allow to create the tags/keywords.
+In order to manage (delete/edit) the tags/keywords, you need to use the keywords feature: Photos -> keywords
 
-**Tag name group**
-
+**Tag group**
 By default, it is "location". It will create tags like: "location:Germany" or "location:Paris".
-
 Tag are create from the address part like city, country, postcode, etc...
-
-It is base on the icon return by the reverse geo code from MapQuest.
+It is base on the API return by the reverse geo-code from MapQuest.
 
 ## Features
 
@@ -126,12 +127,6 @@ Plugins -> LocalFiles Editor:
 GPX track file display a map with an elevation panel.
 
 ![Sample OpenStreetMap GPX](https://github.com/xbgmsharp/piwigo-openstreetmap/wiki/Piwigo_OpenStreetMap_gpx.png)
-
-## Location Tag/keyword
-You can create tags from the address base on the GPS (latitude, longitude) metadata information.
-This feature require [Tag Groups plugin](http://piwigo.org/ext/extension_view.php?eid=781).
-OSM only allow to create the tags/keywords.
-In order to manage (delete/edit) the tags/keywords, you need to use the keywords feature: Photos -> keywords
 
 ## Translation
 You can help by translating the plugin in your language. Thanks to the contributors.
